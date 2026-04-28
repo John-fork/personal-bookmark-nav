@@ -1,0 +1,6 @@
+{
+  "name": "personal-bookmark-nav",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Browser extension that reads history and generates personal frequent-bookmark recommendations."
+}
